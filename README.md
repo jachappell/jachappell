@@ -2,16 +2,16 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
-* <a href="https://www.amon-hen.com/food/37618">Mmmm, Cranberry Pumpkin Spice Ice Cream</a>
+* <a href="https://www.amon-hen.com/television/37625">MST3K Short 1305 – The Wonder of Reproduction</a>
 * <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
+* <a href="https://www.amon-hen.com/humor/37573">Animal Crackers (1930)</a>
+* <a href="https://www.amon-hen.com/music/37554">Windpower</a>
+* <a href="https://www.amon-hen.com/religion/248">Happy Holidays</a>
+* <a href="https://www.amon-hen.com/science/37604">Bootstrap Physics</a>
+* <a href="https://www.amon-hen.com/humor/792">Happy Thanksgiving</a>
+* <a href="https://www.amon-hen.com/food/37618">Mmmm, Cranberry Pumpkin Spice Ice Cream</a>
 * <a href="https://www.amon-hen.com/television/9677">MST3K 0404 – Teenagers from Outer Space</a>
 * <a href="https://www.amon-hen.com/books/297">Reading: A Friend of the Earth</a>
-* <a href="https://www.amon-hen.com/politics/37610">Last Week Tonight – S3 E15: Retirement Plans & 2016 Election Update</a>
-* <a href="https://www.amon-hen.com/television/37495">MST3K Short 1303 – Court Case</a>
-* <a href="https://www.amon-hen.com/humor/37568">The Cocoanuts (1929)</a>
-* <a href="https://www.amon-hen.com/music/37551">Stay Up Late</a>
-* <a href="https://www.amon-hen.com/books/37597">The One Ring</a>
-* <a href="https://www.amon-hen.com/movies/37590">RIP Matthew Bruch</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
@@ -43,4 +43,4 @@
 </details>
 
 # Quote of the Day
-<p><em>Geography is just physics slowed down, with a couple of trees stuck in it.</em><br /> -- Terry Pratchett (<em>The Last Continent</em>)</p>
+<p><em>All right, brain.  You don't like me and I don't like you, but let's just do this and I can get back to killing you with beer.</em><br /> -- Homer J. Simpson</p>
