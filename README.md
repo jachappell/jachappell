@@ -2,16 +2,16 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
+* <a href="https://www.amon-hen.com/television/37021">MST3K 1313 – The Christmas Dragon</a>
+* <a href="https://www.amon-hen.com/politics/37666">Melania’s  Christmas Decorations</a>
+* <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
 * <a href="https://www.amon-hen.com/politics/37613">Last Week Tonight – S3 E16: Brexit & the NRA</a>
 * <a href="https://www.amon-hen.com/humor/5023">Cyber Monday</a>
-* <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
 * <a href="https://www.amon-hen.com/television/37625">MST3K Short 1305 – The Wonder of Reproduction</a>
 * <a href="https://www.amon-hen.com/humor/37573">Animal Crackers (1930)</a>
 * <a href="https://www.amon-hen.com/music/37554">Windpower</a>
 * <a href="https://www.amon-hen.com/religion/248">Happy Holidays</a>
 * <a href="https://www.amon-hen.com/science/37604">Bootstrap Physics</a>
-* <a href="https://www.amon-hen.com/humor/792">Happy Thanksgiving</a>
-* <a href="https://www.amon-hen.com/food/37618">Mmmm, Cranberry Pumpkin Spice Ice Cream</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
@@ -43,4 +43,4 @@
 </details>
 
 # Quote of the Day
-<p><em>No! No! NO! We're not watching the bloody Good Life! Bloody bloody bloody! I hate it! It's so bloody nice! Felicity "Treacle" Kendall and Richard "Sugar-Flavored-Snot" Briars! What do they do now? Chocolate bloody Button ads, that's what! They're just a couple of reactionary stereotypes, confirming the myth that everyone in Britain is a lovable, middle-class eccentric - and I - HATE - THEM!</em><br /> -- Vyvyan Basterd </p>
+<p><em>I'm not a bad guy.  I work hard and I love my kids.  So why should I spend half my Sunday hearing about how I'm going to Hell?</em><br /> -- Homer J. Simpson</p>
