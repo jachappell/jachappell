@@ -2,16 +2,16 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
+* <a href="https://www.amon-hen.com/politics/37697">Racist Draft Dodgers</a>
+* <a href="https://www.amon-hen.com/food/37393">Mmmm, Lactic Acid Drink</a>
+* <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
 * <a href="https://www.amon-hen.com/television/37021">MST3K 1313 – The Christmas Dragon</a>
 * <a href="https://www.amon-hen.com/politics/37666">Melania’s  Christmas Decorations</a>
-* <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
 * <a href="https://www.amon-hen.com/politics/37613">Last Week Tonight – S3 E16: Brexit & the NRA</a>
 * <a href="https://www.amon-hen.com/humor/5023">Cyber Monday</a>
 * <a href="https://www.amon-hen.com/television/37625">MST3K Short 1305 – The Wonder of Reproduction</a>
 * <a href="https://www.amon-hen.com/humor/37573">Animal Crackers (1930)</a>
 * <a href="https://www.amon-hen.com/music/37554">Windpower</a>
-* <a href="https://www.amon-hen.com/religion/248">Happy Holidays</a>
-* <a href="https://www.amon-hen.com/science/37604">Bootstrap Physics</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
@@ -43,4 +43,4 @@
 </details>
 
 # Quote of the Day
-<p><em>I'm not a bad guy.  I work hard and I love my kids.  So why should I spend half my Sunday hearing about how I'm going to Hell?</em><br /> -- Homer J. Simpson</p>
+<p><em>The people in the village were real poor, so none of the children had any toys. But this one little boy had gotten an old enema bag and filled it with rocks, and he would go around and whap the other children across the face with it. Man, I think my heart almost broke. Later the boy came up and offered to give me the toy. This was too much! I reached out my hand, but then he ran away. I chased him down and took the enema bag. He cried a little, but that's the way of these people.</em><br /> -- Jack Handey</p>
