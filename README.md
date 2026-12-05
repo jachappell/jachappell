@@ -2,8 +2,9 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
-* <a href="https://www.amon-hen.com/politics/37657">Shameless lying about Donald Trump</a>
+* <a href="https://www.amon-hen.com/humor/5183">Christmas with the Devil</a>
 * <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
+* <a href="https://www.amon-hen.com/politics/37657">Shameless lying about Donald Trump</a>
 * <a href="https://www.amon-hen.com/politics/37697">Racist Draft Dodgers</a>
 * <a href="https://www.amon-hen.com/food/37393">Mmmm, Lactic Acid Drink</a>
 * <a href="https://www.amon-hen.com/television/37021">MST3K 1313 – The Christmas Dragon</a>
@@ -11,7 +12,6 @@
 * <a href="https://www.amon-hen.com/politics/37613">Last Week Tonight – S3 E16: Brexit & the NRA</a>
 * <a href="https://www.amon-hen.com/humor/5023">Cyber Monday</a>
 * <a href="https://www.amon-hen.com/television/37625">MST3K Short 1305 – The Wonder of Reproduction</a>
-* <a href="https://www.amon-hen.com/humor/37573">Animal Crackers (1930)</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
@@ -43,4 +43,4 @@
 </details>
 
 # Quote of the Day
-<p><em>The fact that man knows right from wrong proves his intellectual superiority to other creatures; but the fact that he can do wrong proves his moral inferiority to any creature that cannot.</em><br /> -- Mark Twain</p>
+<p><em>Maturity is a bitter disappointment for which no remedy exists, unless laughter can be said to remedy anything.</em><br /> -- Kurt Vonnegut Jr.</p>
