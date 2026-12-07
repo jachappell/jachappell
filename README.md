@@ -2,16 +2,16 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
+* <a href="https://www.amon-hen.com/television/37691">MST3K Short 1306 – Cavalcade</a>
+* <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
 * <a href="https://www.amon-hen.com/politics/37759">Conservative Americans?</a>
 * <a href="https://www.amon-hen.com/television/29927">A Carol for Another Christmas (1964)</a>
-* <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
 * <a href="https://www.amon-hen.com/humor/5183">Christmas with the Devil</a>
 * <a href="https://www.amon-hen.com/politics/37657">Shameless lying about Donald Trump</a>
 * <a href="https://www.amon-hen.com/politics/37697">Racist Draft Dodgers</a>
 * <a href="https://www.amon-hen.com/food/37393">Mmmm, Lactic Acid Drink</a>
 * <a href="https://www.amon-hen.com/television/37021">MST3K 1313 – The Christmas Dragon</a>
 * <a href="https://www.amon-hen.com/politics/37666">Melania’s  Christmas Decorations</a>
-* <a href="https://www.amon-hen.com/politics/37613">Last Week Tonight – S3 E16: Brexit & the NRA</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
@@ -43,4 +43,4 @@
 </details>
 
 # Quote of the Day
-<p><em>I got up one morning and couldn't find my socks, so I called Information. She said, "Hello, Information." I said, "I can't find my socks." She said, "They're behind the couch." And they were!</em><br /> -- Stephen Wright</p>
+<p><em>First secure an independent income, then practice virtue.</em><br /> -- Lenny Bruce</p>
