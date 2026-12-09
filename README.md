@@ -2,16 +2,16 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
-* <a href="https://www.amon-hen.com/politics/37688">Last Week Tonight – S3 E17: Doping & Brexit</a>
+* <a href="https://www.amon-hen.com/television/35389">MST3K 1113 – The Christmas That Almost Wasn’t</a>
+* <a href="https://www.amon-hen.com/books/37790">Your Own Special Ring</a>
 * <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
+* <a href="https://www.amon-hen.com/politics/37688">Last Week Tonight – S3 E17: Doping & Brexit</a>
 * <a href="https://www.amon-hen.com/television/37691">MST3K Short 1306 – Cavalcade</a>
 * <a href="https://www.amon-hen.com/politics/37759">Conservative Americans?</a>
 * <a href="https://www.amon-hen.com/television/29927">A Carol for Another Christmas (1964)</a>
 * <a href="https://www.amon-hen.com/humor/5183">Christmas with the Devil</a>
 * <a href="https://www.amon-hen.com/politics/37657">Shameless lying about Donald Trump</a>
 * <a href="https://www.amon-hen.com/politics/37697">Racist Draft Dodgers</a>
-* <a href="https://www.amon-hen.com/food/37393">Mmmm, Lactic Acid Drink</a>
-* <a href="https://www.amon-hen.com/television/37021">MST3K 1313 – The Christmas Dragon</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
@@ -43,4 +43,4 @@
 </details>
 
 # Quote of the Day
-<p><em>Anyone who is capable of getting themselves made President should on no account be allowed to do the job.</em><br /> -- Douglas Adams (<em>The Hitchhiker's Guide to the Galaxy</em>)</p>
+<p><em>If happiness is in your destiny, you need not be in a hurry.</em><br /> -- Chinese proverb</p>
