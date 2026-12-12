@@ -2,16 +2,16 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
+* <a href="https://www.amon-hen.com/music/25460">White Christmas</a>
+* <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
 * <a href="https://www.amon-hen.com/politics/37818">AI is not like the internet in the 1990s</a>
 * <a href="https://www.amon-hen.com/movies/27036">RiffTrax – Santa Claus</a>
-* <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
 * <a href="https://www.amon-hen.com/humor/37676">Mmmm, Donner Kebab</a>
 * <a href="https://www.amon-hen.com/politics/37806">Today’s Republican Party</a>
 * <a href="https://www.amon-hen.com/television/35389">MST3K 1113 – The Christmas That Almost Wasn’t</a>
 * <a href="https://www.amon-hen.com/books/37790">Your Own Special Ring</a>
 * <a href="https://www.amon-hen.com/politics/37688">Last Week Tonight – S3 E17: Doping & Brexit</a>
 * <a href="https://www.amon-hen.com/television/37691">MST3K Short 1306 – Cavalcade</a>
-* <a href="https://www.amon-hen.com/politics/37759">Conservative Americans?</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
@@ -43,4 +43,4 @@
 </details>
 
 # Quote of the Day
-<p><em>Either this man is dead or my watch has stopped.</em><br /> -- Groucho Marx</p>
+<p><em>If I ever opened a trampoline store, I don't think I'd call it Trampo-Land, because you might think it was a store for tramps, which is not the impression we are trying to convey with our store. On the other hand, we would not prohibit tramps from browsing, or testing the trampolines, unless a tramp's gyrations seemed to be getting out of control.</em><br /> -- Jack Handey</p>
