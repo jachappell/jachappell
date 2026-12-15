@@ -2,8 +2,9 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
-* <a href="https://www.amon-hen.com/television/37803">MST3K Short 1307 – Balance Beam for Girls</a>
+* <a href="https://www.amon-hen.com/politics/37719">Last Week Tonight – S3 E18: RNC, 2016 Election Update & Brexit Update</a>
 * <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
+* <a href="https://www.amon-hen.com/television/37803">MST3K Short 1307 – Balance Beam for Girls</a>
 * <a href="https://www.amon-hen.com/movies/25489">A Christmas Carol  (1984)</a>
 * <a href="https://www.amon-hen.com/music/25460">White Christmas</a>
 * <a href="https://www.amon-hen.com/politics/37818">AI is not like the internet in the 1990s</a>
@@ -11,7 +12,6 @@
 * <a href="https://www.amon-hen.com/humor/37676">Mmmm, Donner Kebab</a>
 * <a href="https://www.amon-hen.com/politics/37806">Today’s Republican Party</a>
 * <a href="https://www.amon-hen.com/television/35389">MST3K 1113 – The Christmas That Almost Wasn’t</a>
-* <a href="https://www.amon-hen.com/books/37790">Your Own Special Ring</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
@@ -43,4 +43,4 @@
 </details>
 
 # Quote of the Day
-<p><em>Bad movies have taught us that sheriffs hold on to their belts a lot.</em><br /> -- Crow T. Robot</p>
+<p><em>A girl phoned me the other day and said "Come on over, there's nobody home." I went over. Nobody was home.</em><br /> -- Rodney Dangerfield</p>
