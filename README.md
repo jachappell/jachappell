@@ -2,16 +2,16 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
-* <a href="https://www.amon-hen.com/television/28367">RiffTrax – The Star Wars Holiday Special</a>
+* <a href="https://www.amon-hen.com/music/30035">December Snow</a>
+* <a href="https://www.amon-hen.com/books/297">Reading: Sir Gawain And The Green Knight</a>
 * <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
+* <a href="https://www.amon-hen.com/television/28367">RiffTrax – The Star Wars Holiday Special</a>
 * <a href="https://www.amon-hen.com/cleveland/37706">Irredeemable Fast Food Gift Certificates</a>
 * <a href="https://www.amon-hen.com/television/5073">MST3K 0521 – Santa Claus</a>
 * <a href="https://www.amon-hen.com/politics/37859">Don’t forget today’s one hour fast</a>
 * <a href="https://www.amon-hen.com/politics/37719">Last Week Tonight – S3 E18: RNC, 2016 Election Update & Brexit Update</a>
 * <a href="https://www.amon-hen.com/television/37803">MST3K Short 1307 – Balance Beam for Girls</a>
 * <a href="https://www.amon-hen.com/movies/25489">A Christmas Carol  (1984)</a>
-* <a href="https://www.amon-hen.com/music/25460">White Christmas</a>
-* <a href="https://www.amon-hen.com/politics/37818">AI is not like the internet in the 1990s</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
@@ -43,4 +43,4 @@
 </details>
 
 # Quote of the Day
-<p><em>We don't know who they are or where they come from, but we do know that they stand for everything we don't stand for.  Also, I heard they said you guys look like dorks.</em><br /> -- Captain Zapp Brannigan</p>
+<p><em>Science is facts; just as houses are made of stones, so is science made of facts; but a pile of stones is not a house and a collection of facts is not necessarily science.</em><br /> -- Henri Poincare</p>
