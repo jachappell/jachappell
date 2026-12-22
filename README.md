@@ -2,6 +2,8 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
+* <a href="https://www.amon-hen.com/miscellaneous/1766">National Flashlight Day</a>
+* <a href="https://www.amon-hen.com/politics/37723">Last Week Tonight – S3 E19: DNC, North Carolina & Turkey</a>
 * <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
 * <a href="https://www.amon-hen.com/television/37838">MST3K Short 1308 – Bicycling Visual Skills</a>
 * <a href="https://www.amon-hen.com/movies/25398">Scrooge (1935)</a>
@@ -10,8 +12,6 @@
 * <a href="https://www.amon-hen.com/television/28367">RiffTrax – The Star Wars Holiday Special</a>
 * <a href="https://www.amon-hen.com/cleveland/37706">Irredeemable Fast Food Gift Certificates</a>
 * <a href="https://www.amon-hen.com/television/5073">MST3K 0521 – Santa Claus</a>
-* <a href="https://www.amon-hen.com/politics/37859">Don’t forget today’s one hour fast</a>
-* <a href="https://www.amon-hen.com/politics/37719">Last Week Tonight – S3 E18: RNC, 2016 Election Update & Brexit Update</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
@@ -43,4 +43,4 @@
 </details>
 
 # Quote of the Day
-<p><em>The big thieves hang the little ones.</em><br /> -- Czech Proverb</p>
+<p><em>When Michael was in charge, this place was like the Roman Empire. And the Wild West. And war-torn Poland. And Poland.</em><br /> -- Dwight Kurt Schrute III</p>
