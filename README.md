@@ -2,16 +2,16 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
+* <a href="https://www.amon-hen.com/television/5079">MST3K 0321 – Santa Claus Conquers the Martians</a>
+* <a href="https://www.amon-hen.com/politics/37910">Heroin and Roadkill</a>
+* <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
 * <a href="https://www.amon-hen.com/miscellaneous/1766">National Flashlight Day</a>
 * <a href="https://www.amon-hen.com/politics/37723">Last Week Tonight – S3 E19: DNC, North Carolina & Turkey</a>
-* <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
 * <a href="https://www.amon-hen.com/television/37838">MST3K Short 1308 – Bicycling Visual Skills</a>
 * <a href="https://www.amon-hen.com/movies/25398">Scrooge (1935)</a>
 * <a href="https://www.amon-hen.com/music/30035">December Snow</a>
 * <a href="https://www.amon-hen.com/books/297">Reading: Sir Gawain And The Green Knight</a>
 * <a href="https://www.amon-hen.com/television/28367">RiffTrax – The Star Wars Holiday Special</a>
-* <a href="https://www.amon-hen.com/cleveland/37706">Irredeemable Fast Food Gift Certificates</a>
-* <a href="https://www.amon-hen.com/television/5073">MST3K 0521 – Santa Claus</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
@@ -43,4 +43,4 @@
 </details>
 
 # Quote of the Day
-<p><em>When Michael was in charge, this place was like the Roman Empire. And the Wild West. And war-torn Poland. And Poland.</em><br /> -- Dwight Kurt Schrute III</p>
+<p><em>My Grandmother is over eighty and still doesn't need glasses.  Drinks right out of the bottle.</em><br /> -- Henny Youngman</p>
