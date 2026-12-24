@@ -2,6 +2,8 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
+* <a href="https://www.amon-hen.com/food/37780">Mmmm, Braized Cub Bear</a>
+* <a href="https://www.amon-hen.com/humor/18780">Happy Festivus!</a>
 * <a href="https://www.amon-hen.com/television/5079">MST3K 0321 – Santa Claus Conquers the Martians</a>
 * <a href="https://www.amon-hen.com/politics/37910">Heroin and Roadkill</a>
 * <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
@@ -10,8 +12,6 @@
 * <a href="https://www.amon-hen.com/television/37838">MST3K Short 1308 – Bicycling Visual Skills</a>
 * <a href="https://www.amon-hen.com/movies/25398">Scrooge (1935)</a>
 * <a href="https://www.amon-hen.com/music/30035">December Snow</a>
-* <a href="https://www.amon-hen.com/books/297">Reading: Sir Gawain And The Green Knight</a>
-* <a href="https://www.amon-hen.com/television/28367">RiffTrax – The Star Wars Holiday Special</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
