@@ -2,16 +2,16 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
+* <a href="https://www.amon-hen.com/humor/246">It’s a Philip K. Dick Christmas</a>
+* <a href="https://www.amon-hen.com/humor/37872">Cinematic Titanic – Santa Claus Conquers The Martians</a>
+* <a href="https://www.amon-hen.com/television/5238">The Spirit of Christmas</a>
+* <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
 * <a href="https://www.amon-hen.com/food/37780">Mmmm, Braized Cub Bear</a>
 * <a href="https://www.amon-hen.com/humor/18780">Happy Festivus!</a>
 * <a href="https://www.amon-hen.com/television/5079">MST3K 0321 – Santa Claus Conquers the Martians</a>
 * <a href="https://www.amon-hen.com/politics/37910">Heroin and Roadkill</a>
-* <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
 * <a href="https://www.amon-hen.com/miscellaneous/1766">National Flashlight Day</a>
 * <a href="https://www.amon-hen.com/politics/37723">Last Week Tonight – S3 E19: DNC, North Carolina & Turkey</a>
-* <a href="https://www.amon-hen.com/television/37838">MST3K Short 1308 – Bicycling Visual Skills</a>
-* <a href="https://www.amon-hen.com/movies/25398">Scrooge (1935)</a>
-* <a href="https://www.amon-hen.com/music/30035">December Snow</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
@@ -43,4 +43,4 @@
 </details>
 
 # Quote of the Day
-<p><em>My Grandmother is over eighty and still doesn't need glasses.  Drinks right out of the bottle.</em><br /> -- Henny Youngman</p>
+<p><em>The day after tomorrow is the third day of the rest of your life.</em><br /> -- George Carlin</p>
