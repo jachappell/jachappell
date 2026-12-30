@@ -2,8 +2,9 @@
 
 <details><summary> <a href="https://www.amon-hen.com">Yet Another Website</a> </summary>
 
-* <a href="https://www.amon-hen.com/politics/37728">Last Week Tonight – S3 E20: Journalism & the Olympics</a>
+* <a href="https://www.amon-hen.com/television/9736">MST3K 0405 – Being From Another Planet</a>
 * <a href="https://www.amon-hen.com/computing/internet/www/435">Quote of the Day</a>
+* <a href="https://www.amon-hen.com/politics/37728">Last Week Tonight – S3 E20: Journalism & the Olympics</a>
 * <a href="https://www.amon-hen.com/television/37841">MST3K Short 1309 – The Bicycle Driver</a>
 * <a href="https://www.amon-hen.com/movies/37853">The Visitor (1979)</a>
 * <a href="https://www.amon-hen.com/books/37937">Newtonian Swag: 2026</a>
@@ -11,7 +12,6 @@
 * <a href="https://www.amon-hen.com/humor/246">It’s a Philip K. Dick Christmas</a>
 * <a href="https://www.amon-hen.com/humor/37872">Cinematic Titanic – Santa Claus Conquers The Martians</a>
 * <a href="https://www.amon-hen.com/television/5238">The Spirit of Christmas</a>
-* <a href="https://www.amon-hen.com/food/37780">Mmmm, Braized Cub Bear</a>
 </details>
 
 <details><summary> <a href="https://www.drum-corps.net">Drum and Bugle Corps</a> </summary>
@@ -43,4 +43,4 @@
 </details>
 
 # Quote of the Day
-<p><em>He wrapped himself in quotations- as a beggar would enfold himself in the purple of Emperors.</em><br /> -- Rudyard Kipling</p>
+<p><em>Leslie has a lot of qualities I find horrifying, but the worst one by far is how thoughtful she can be.</em><br /> -- Ron Swanson</p>
